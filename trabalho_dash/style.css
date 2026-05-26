@@ -381,25 +381,105 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
     margin-top: 10px;
 }
 
+.middle-body-mid .target {
+    width: 48%;
+    display: flex;
+    flex-direction: column;   
+    align-items: center;
+    justify-content: space-between; 
+    border-radius: 20px;
+    padding: 20px;
+    background-color: var(--sb_background);
+}
+
+.target .results {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;         
+}
+
+
+.result-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.result-text {
+    width: 90px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin: 0;
+}
+
+.result-text h5 {
+    margin: 0;
+    line-height: 1;
+    
+}
+
+.result-text h2 {
+    font-size: 10px;          
+    font-weight: 600;
+    color: var(--text);      
+    line-height: 3;
+    padding: 0;    
+    margin: 0;
+    margin-top: 4px;
+}
+
+.circle-legend {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin: 0;
+}
+
+.achieved-color {
+    background-color: var(--progress-bar-left); 
+}
+
+.progress-color {
+    background-color: var(--progress-bar-background); 
+}
+
+.target .circle-graphic {
+    background: conic-gradient(var(--progress-bar-left) 0% 70%, var(--progress-bar-background) 70% 100%);
+    width: 100px;  
+    height: 100px; 
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.target .circle-inner {
+    background-color: var(--sb_background);
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .middle-body-mid .graph {
     width: 47.5%;
     display: flex;
     align-items: center;
+    flex-direction: column;
     justify-content: space-around; 
     border-radius: 20px;
-    padding: 35px;
+    padding: 20px;
     background-color: var(--sb_background);
 }
 
-.middle-body-mid .target {
-    width: 48%;
-    display: flex;
-    align-items: center;
-    justify-content: space-around; 
-    border-radius: 20px;
-    padding: 35px;
-    background-color: var(--sb_background);
+.middle-body-mid .graph img {
+    max-width: 270px;
 }
+
+
 
 /*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 -------------MIDDLE-BODY-BOT------------
