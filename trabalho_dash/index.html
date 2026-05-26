@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho da Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h1>FINANCIAL DASHBOARD</h1>
+            <div class="line"></div>
+            <h3>UX/UI</h3>
+            <div class="little-line"></div>
+            <h3>WEB</h3>
+        </div>
+
+        <div class="main">
+            <div class="side-bar">
+                <div class="menu-section">
+                    <div class="menu-itens">
+                        <span class="material-icons selected">home</span>
+                        <h4 class="selected">Dashboard</h4>
+                    </div>
+                    <div class="menu-itens">
+                        <span class="material-icons">receipt_long</span>
+                        <h4>Documents</h4>
+                    </div>
+                    <div class="menu-itens">
+                        <span class="material-icons">credit_card</span>
+                        <h4>Payments</h4>
+                    </div>
+                    <div class="menu-itens">
+                        <span class="material-icons">calendar_month</span>
+                        <h4>Calendar</h4>
+                    </div>
+                    <div class="menu-itens">
+                        <span class="material-icons">person</span>
+                        <h4>Profile</h4>
+                    </div>
+                    <div class="menu-itens border-bottom">
+                        <span class="material-icons"></span>
+                        <h4></h4>
+                    </div>
+                    <div class="menu-itens">
+                        <span class="material-icons"></span>
+                        <h4></h4>
+                    </div>
+                    <div class="menu-itens">
+                        <span class="material-icons">toggle_off</span>
+                        <h4>DarkMode</h4>
+                    </div>
+                    <div class="menu-itens">
+                        <span class="material-icons">settings</span>
+                        <h4>Settings</h4>
+                    </div>
+                    <div class="menu-itens">
+                        <span class="material-icons color-red">logout</span>
+                        <h4 class="color-red">Logout</h4>
+                    </div>
+                </div>
+                <div class="upgrade">
+                    <img src="imagens/rocket.png" alt="foguete">
+                    <h2>Upgrade to Pro</h2>
+                    <h5>Check your magic on this Pro Dashboard</h5>
+                </div>
+            </div>
+
+            <div class="middle-content">
+                <div class="middle-header">
+                    <div class="search-box">
+                        <span class="material-icons">search</span>
+                        <input
+                        type="text"
+                        name="search"
+                        id="search"
+                        placeholder="Tap here to seach"/>
+                    </div>
+                    <div class="mails">
+                        <span class="material-icons selected">mail</span>
+                    </div>
+                    <div class="notifications">
+                        <span class="material-icons selected">notifications</span>
+                    </div>
+                </div>
+
+                <div class="middle-body-up">
+                    <div class="middle-body1">
+                        <div class="card-text-section">
+                            <h2>Total Finance</h2>
+                            <h6>9,900k</h6>
+                        </div>
+                        <div class="circle-graphic">
+                            <div class="circle-inner">
+                                <span>+70%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="middle-body2">
+                        <div class="card-text-section">
+                            <h2>Total Expense</h2>
+                            <h6>8,240k</h6>
+                        </div>
+                        <div class="circle-graphic">
+                            <div class="circle-inner">
+                                <span>+80%</span>
+                            </div>
+                        </div>
+                    </div>  
+                </div>
+
+                <div class="middle-body-mid">
+                    <div class="graph">
+                        <h2>Monday, 28 December 2021</h2>
+                    </div>
+                    <div class="target"></div>
+                </div>
+
+                <div class="middle-body-bot">
+                    <div class="projects-container">
+                        <h2>Projects Finance</h2>
+                        <table class="projects-table">
+                            <thead>
+                                <tr>
+                                    <th><h2>Name</h2></th>
+                                    <th><h2>Progress</h2></th>
+                                    <th><h2>Achieved</h2></th>
+                                    <th><h2>Status</h2></th>
+                                    <th class="text-right"><h2>View all</h2></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="user-info">
+                                            <img src="imagens/financer1.jpg" alt="foto1">
+                                            <h2>Darby Day</h2>
+                                        </div>
+                                    </td>
+                                    <td><h2>Meet the target</h2></td>
+                                    <td><h2>$145,000</h2></td>
+                                    <td><h2>Financial Officer</h2></td>
+                                    <td class="text-right"><h6>...</h6></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="user-info">
+                                            <img src="imagens/financer2.png" alt="foto2">
+                                            <h2>Helt Diven</h2>
+                                        </div>
+                                    </td>
+                                    <td><h2>On Going</h2></td>
+                                    <td><h2>$299,000</h2></td>
+                                    <td><h2>Project Manager</h2></td>
+                                    <td class="text-right"><h6>...</h6></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-elements">
+                <div class="right-container">
+                    <div class="informations">
+                        <img src="imagens/selfie.png" alt="foto3">
+                        <h2>Emmy Dansom</h2>
+                        <h4>CEO</h4>
+                    </div>
+                    <div class="buttons border-bottom">
+                        <div class="box">
+                            <span class="material-icons">groups</span>
+                        </div>
+                        <div class="box">
+                            <span class="material-icons">timeline</span>
+                        </div>
+                        <div class="box">
+                            <span class="material-icons">description</span>
+                        </div>
+                    </div>
+                    <div class="about">
+                        <h2>About</h2>
+                        <h5>Organized activities to make money and sell goods and services for a profit</h5>
+                    </div>
+                    <div class="friends">
+                        <div class="friend-row">
+                            <div class="picture">
+                                <img src="imagens/friend1.jpg" alt="friend1">
+                            </div>
+                            <div class="who">
+                                <h2>Jonie Juger</h2>
+                                <h5>Project Manager</h5>
+                            </div>
+                        </div>
+                        
+                        <div class="friend-row">
+                            <div class="picture">
+                                <img src="imagens/friend2.png" alt="friend2">
+                            </div>
+                            <div class="who">
+                                <h2>Sarah Hosten</h2>
+                                <h5>Graphic Designer</h5>
+                            </div>
+                        </div>
+                        <div class="friend-row">
+                            <div class="picture">
+                                <img src="imagens/friend3.jpg" alt="friend3">
+                            </div>
+                            <div class="who">
+                                <h2>Deckrad Anne</h2>
+                                <h5>Financial Treasurer</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="money">
+                    <div class="card">
+                        <h2>Send Money</h2>
+                        <div class="circle"></div>
+                        <h5 class=selected>Your card</h5>
+                    </div>
+                    <div class="value">
+                        <h3>$145,000</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

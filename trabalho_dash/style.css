@@ -1,0 +1,618 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+:root {
+
+    /* background-color */
+    --bg-color: rgb(15, 19, 28);
+
+    /* header colors */
+    --background: rgb(15, 20, 26);
+    --text: rgb(242, 247, 253);
+
+    /* side-bar colors */
+    --sb_background: rgb(38, 45, 51);
+    --icon_text: rgb(137, 142, 146);
+    --red_text_icon: rgb(173, 78, 90);
+    --rocket_circle: rgb(197, 172, 29);
+
+    /* seach-bar colors */
+    --seach-color: rgb(146, 151, 155);
+
+    /* left-box colors */
+    --left-box1: rgb(105, 86, 212);
+    --left-box2: rgb(83, 33, 164);
+    
+    /* right-box colors */
+    --right-box1: rgb(160, 74, 208);
+    --right-box2: rgb(145, 30, 187);
+
+    /* progress-bar colors */
+    --progress-bar-background: rgb(249, 245, 251);
+    --progress-bar-left: rgb(201, 117, 245);
+    --progress-bar-right: rgb(175, 149, 250);
+    
+    /* button colors */
+    --button-color: rgb(110, 78, 163);
+
+    /* friends-border colors */
+    --friend1: rgb(122, 131, 147);
+    --friend2: rgb(98, 99, 121);
+    --friend3: rgb(115, 101, 117);
+
+    /* circles colors */
+    --your-card: rgb(255, 149, 195)
+}
+
+
+
+
+* {
+    margin: 5px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'inter', sans-serif;
+}
+
+.body {
+    background-color: var(--bg-color);
+}
+
+.container {
+    margin: 0 auto;
+    height: 100vh;
+    width: 70%;
+    padding: 10px 20px 30px;
+    justify-content: center;
+    background-image: linear-gradient(rgba(233, 149, 229, 0.356), rgba(255, 255, 255, 0.651)), url(imagens/fundo_roxo.avif);
+}
+
+h1 {
+    color: var(--text);
+    font-size: 30px;
+    font-weight: 400;
+}
+
+h2 {
+    color: var(--text);
+    font-size: 13px;
+}
+
+h3 {
+    color: var(--text);
+    font-size: 18px;
+    font-weight: 300;
+}
+
+h4 {
+    color: var(--icon_text);
+    font-size: 12px;
+}
+
+h5 {
+    color: var(--icon_text);
+    font-size: 9px;
+}
+
+h6 {
+    color: var(--text);
+    font-size: 23px
+}
+
+.border-bottom {
+    border-bottom: 1px solid var(--icon_text);
+}
+
+.color-red {
+    color: var(--red_text_icon) !important;
+}
+
+.selected {
+    color: var(--text) !important;
+}
+
+/*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+----------------HEADER------------------
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
+
+.header {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    background-color: var(--background);
+    border-radius: 30px;
+    padding: 30px
+}
+
+.line {
+    flex-grow: 1;
+    border-bottom: 2px dashed var(--text);
+}
+
+.little-line {
+    flex-grow: 0.2;
+    border-bottom: 2px dashed var(--text);
+}
+
+/*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+-----------------MAIN-------------------
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
+
+.main {
+    width: 99%;
+    height: 86%;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 20px;
+    padding-left: 20px;
+    background-color: var(--background);
+    border-radius: 30px;
+    margin-top: 50px;
+}
+
+
+/*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+---------------SIDE-BAR------------------
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
+
+.side-bar {
+    width: 14%;
+    display: flex;
+    flex-direction: column;
+}
+
+.side-bar .menu-section {
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 15px;
+    background-color: var(--sb_background);
+    border-radius: 20px;
+}
+
+.side-bar .menu-section .menu-itens {
+    width: 75%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.side-bar .menu-section .material-icons {
+    color: var(--icon_text);
+    font-size: 20px;
+    padding-right: 8px;
+}
+
+.side-bar .upgrade {
+    height: 180px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--sb_background);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.side-bar .upgrade img {
+    width: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--rocket_circle);
+    padding: 2px;
+}
+
+/*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+-------------MIDDLE-HEADER-------------
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
+
+.middle-content {
+    width: 58%;
+    display: flex;
+    height: 200px;
+    flex-wrap: wrap;
+    margin-left: 20px;
+}
+
+.middle-header {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.middle-header .search-box {
+    width: 70%;
+    height: 60px;
+    display: flex;
+    padding-left: 20px;
+    align-items: center;
+    background-color: var(--sb_background);
+    border-radius: 20px;
+}
+
+.middle-header .search-box .material-icons {
+    color: var(--seach-color);
+    font-size: 28px;
+}
+
+#search {
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+.middle-header .mails {
+   width: 80px;
+   height: 60px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color: var(--sb_background);
+   border-radius: 20px;
+}
+
+.middle-header .notifications {
+    width: 80px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--sb_background);
+    border-radius: 20px;
+}
+
+/*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+-------------MIDDLE-BODY-------------
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
+
+.middle-body-up {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+
+.middle-body1, .middle-body2 {
+    width: 47.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around; 
+    border-radius: 20px;
+    padding: 35px;
+}
+
+.middle-body1 {
+    background-image: linear-gradient(to right, var(--left-box1), var(--left-box2));
+}
+
+.middle-body2 {
+    background-image: linear-gradient(to right, var(--right-box1), var(--right-box2));
+}
+
+.card-text-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.middle-body-up .middle-body1 .left-box1 h3 {
+    font-weight: 100px;
+    font-weight: 400;
+}
+
+.progress-box {
+  background-color: #5d3ebe;
+  padding: 50px;
+  border-radius: 0px;
+  display: inline-block;
+}
+
+.circle-graphic {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle-inner {
+    width: 49px;
+    height: 49px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle-inner span {
+    color: #ffffff;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.middle-body-up .middle-body2 .right-box1 h3 {
+    font-weight: 100px;
+    font-weight: 400;
+}
+
+.middle-body1 .circle-graphic {
+    background: conic-gradient(var(--progress-bar-left) 0% 75%, var(--progress-bar-background) 0% 100%);
+}
+
+.middle-body1 .circle-inner {
+    background-color: rgb(90, 49, 178);
+}
+
+.middle-body2 .circle-graphic {
+    background: conic-gradient(var(--progress-bar-right) 0% 75%, var(--progress-bar-background) 50% 100%);
+}
+
+.middle-body2 .circle-inner {
+    background-color: rgb(151, 47, 195); 
+}
+
+.circle-inner span {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+/*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+-------------MIDDLE-BODY-MID-------------
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
+
+.middle-body-mid {
+    width: 100%;
+    height: 270px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.middle-body-mid .graph {
+    width: 47.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around; 
+    border-radius: 20px;
+    padding: 35px;
+    background-color: var(--sb_background);
+}
+
+.middle-body-mid .target {
+    width: 48%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around; 
+    border-radius: 20px;
+    padding: 35px;
+    background-color: var(--sb_background);
+}
+
+/*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+-------------MIDDLE-BODY-BOT------------
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
+
+.middle-body-bot {
+    width: 100%;
+    height: 190px;
+    display: flex;    
+}
+
+.middle-body-bot .projects-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--sb_background);
+    border-radius: 20px;
+}
+
+.middle-body-bot .projects-container h2 {
+    font-size: 11px;
+    font-weight: 500;
+    padding-top: 17px;
+    padding-left: 20px;
+}
+
+.middle-body-bot .projects-container .projects-table {
+    width: 92%;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+.middle-body-bot .projects-container .projects-table th h2{
+    text-align: left;
+    color: var(--icon_text);
+    font-size: 11px;
+    font-weight: 400;
+    padding-left: 15px;
+}
+
+.projects-table td h2 {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--text);
+    margin: 0;
+}
+
+.text-right {
+    text-align: right !important;
+}
+
+.projects-table .user-info {
+    display: flex;
+    align-items: center
+}
+
+.projects-table .user-info img {
+    max-width: 23px;
+    max-height: 23px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0;
+}
+
+.projects-table th:nth-child(1), .projects-table td:nth-child(1) { width: 20%; } /* Nome */
+.projects-table th:nth-child(2), .projects-table td:nth-child(2) { width: 20%; } /* Progress */
+.projects-table th:nth-child(3), .projects-table td:nth-child(3) { width: 25%; } /* Achieved */
+.projects-table th:nth-child(4), .projects-table td:nth-child(4) { width: 20%; } /* Status */
+ .projects-table th:nth-child(5), .projects-table td:nth-child(5) { width: 10%; } /* View */
+
+/*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+-------------RIGHT-CONTAINER------------
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
+
+.right-container {
+    width: 270px;
+    height: 600px;
+    padding-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: var(--sb_background);
+    border-radius: 20px;
+}
+
+.right-container .informations {
+    width: 100%;
+    height: 130px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.right-container .informations img {
+    max-width: 80px;
+    max-height: 80px;
+    border-radius: 50%;
+    border: 1px solid var(--progress-bar-right);
+    padding: 5px;
+}
+
+.right-container .informations h4 {
+    font-size: 10px;
+    line-height: 0
+}
+
+.right-container .buttons {
+    width: 100%;
+    height: 85px;
+    display: flex;
+    padding-top: 3px;
+}
+
+.right-container .buttons .material-icons {
+    width: 60px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--button-color);
+    border-radius: 10px;
+    color: var(--text);
+    font-size: 22px;
+}
+
+.right-container .about {
+    width: 92%;
+    height: 85px;
+    margin-top: 33px;
+    margin-left: 10px;
+    line-height: 2;
+}
+
+.right-container .about h5 {
+    font-size: 11px;
+}
+
+.right-container .friends {
+    width: 92%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.right-container .friends .friend-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.right-container .friends .picture img {
+    max-width: 53px;
+    max-height: 53px;
+    border-radius: 50%;
+    border: 1px solid var(--friend1);
+    padding: 5px;
+    margin: 0;
+}
+
+.right-container .friends .who {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+}
+
+.right-container .friends .who h5 {
+    font-size: 10px;
+}
+
+.money {
+    width: 271px;
+    height: 80px;
+    display: flex;
+    margin-top: 20px;
+    background-color: var(--sb_background);
+    border-radius: 10px;
+}
+
+.money .card {
+    width: 100px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.money .card .circle {
+    width: 14px;
+    height: 14px;
+    background-color: var(--your-card);
+    border-radius: 50%;
+}
+
+.money .card h5 {
+    font-size: 11px;
+}
+
+.money .card h2 {
+    font-size: 11.5px;
+    line-height: 0;
+}
+
+.money .value {
+    width: 145px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.money .value h3 {
+    font-weight: 500;
+}
